@@ -3,5 +3,5 @@ deps:
       branch: PMM-15194-migrate-encryption-to-v2
       url: https://github.com/percona/pmm
     - name: pmm-qa
-      branch: PMM-15194-encryption-rotation-messages
+      branch: PMM-15375-reapply-encryption-specs
       url: https://github.com/percona/pmm-qa
