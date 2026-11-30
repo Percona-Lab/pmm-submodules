@@ -2,3 +2,6 @@ deps:
   - name: pmm
     branch: PMM-11662-node-labels
     url: https://github.com/percona/pmm
+  - name: pmm-qa
+    branch: PMM-11662-update-node-help-tests
+    url: https://github.com/percona/pmm-qa
