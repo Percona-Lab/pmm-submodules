@@ -2,4 +2,6 @@ deps:
   - name: pmm
     branch: PMM-616-multi-source-replication
     url: https://github.com/percona/pmm
-    
+  - name: pmm-qa
+    branch: PMM-15680-replication-summary-per-channel
+    url: https://github.com/percona/pmm-qa
