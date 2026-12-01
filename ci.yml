@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-15907-submodules-v3-to-main
+    url: https://github.com/percona/pmm
