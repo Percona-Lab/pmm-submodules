@@ -2,3 +2,6 @@ deps:
   - name: pmm
     branch: PMM-15965-replset-environment-filter
     url: https://github.com/percona/pmm
+  - name: pmm-qa
+    branch: PMM-15965-replset-env-filter-test
+    url: https://github.com/percona/pmm-qa
