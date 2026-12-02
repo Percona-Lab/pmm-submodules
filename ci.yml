@@ -2,3 +2,6 @@ deps:
     - name: pmm
       branch: PMM-15919-fix-late-database-creation
       url: https://github.com/percona/pmm
+    - name: pmm-qa
+      branch: PMM-15919-grafana-db-startup-tests
+      url: https://github.com/percona/pmm-qa
