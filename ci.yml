@@ -1,0 +1,5 @@
+deps:
+  - name: pmm
+    branch: PMM-16036-router-summary-mongos-queues
+  - name: pmm-qa
+    branch: PMM-15123-psmdb-83-default
