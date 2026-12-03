@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-12868-enable-collectors
+    url: https://github.com/percona/pmm
