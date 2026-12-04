@@ -5,3 +5,6 @@ deps:
 - name: pmm-qa
   branch: PMM-15212-migrate-alert-templates
   url: https://github.com/percona/pmm-qa
+- name: grafana
+  branch: PMM-15212-redirect-alert-templates
+  url: https://github.com/percona/grafana
