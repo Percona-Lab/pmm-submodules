@@ -1,0 +1,3 @@
+deps:
+  - name: pmm
+    branch: PMM-16036-mongodb-advisors-83
