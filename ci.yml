@@ -1,0 +1,4 @@
+deps:
+    - name: pmm
+      branch: PMM-15964-fix-pg-stop-timeout-on-fist-start
+      url: https://github.com/percona/pmm
