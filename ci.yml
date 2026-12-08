@@ -1,3 +1,6 @@
 deps:
   - name: pmm
     branch: PMM-15906-external-haproxy-node-select
+  - name: pmm-qa
+    branch: PMM-15003-add-instance-pmm-ui
+    url: https://github.com/percona/pmm-qa
