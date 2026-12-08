@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-15726-service-threshold-overrides
+    url: https://github.com/percona/pmm
