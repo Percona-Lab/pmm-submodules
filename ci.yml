@@ -2,3 +2,6 @@ deps:
   - name: pmm
     branch: PMM-15894-telemetry-api-usage-query
     url: https://github.com/percona/pmm
+  - name: pmm-qa
+    branch: PMM-15894-api-usage-telemetry-test
+    url: https://github.com/percona/pmm-qa
