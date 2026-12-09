@@ -2,3 +2,6 @@ deps:
   - name: pmm
     branch: PMM-15902-mongodb-profiler-dead-cursor
     url: https://github.com/percona/pmm
+  - name: pmm-qa
+    branch: PMM-15902-qan-mongo-failover
+    url: https://github.com/percona/pmm-qa
