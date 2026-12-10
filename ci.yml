@@ -5,3 +5,6 @@ deps:
   - name: pmm-qa
     branch: PMM-12868-enable-collectors-tests
     url: https://github.com/percona/pmm-qa
+  - name: postgres_exporter
+    branch: PMM-12868-enable-collectors
+    url: https://github.com/percona/postgres_exporter
