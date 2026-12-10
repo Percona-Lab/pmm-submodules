@@ -8,6 +8,3 @@ deps:
 - name: pmm-qa
   branch: PMM-14961-pmm-dump-ui
   url: https://github.com/percona/pmm-qa
-- name: pmm-dump
-  branch: PMM-14961-pmm-dump-ui
-  url: https://github.com/percona/pmm-dump
