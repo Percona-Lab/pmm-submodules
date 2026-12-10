@@ -47,10 +47,6 @@
 	path = sources/pmm-dump
 	url = https://github.com/percona/pmm-dump
 	branch = main
-[submodule "watchtower"]
-	path = sources/watchtower/src/github.com/percona/watchtower
-	url = https://github.com/percona/watchtower
-	branch = main
 
 ## PMM Tests
 [submodule "pmm-qa"]
