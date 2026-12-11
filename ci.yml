@@ -1,0 +1,6 @@
+deps:
+  - name: pmm
+    branch: PMM-15929-rta-autorefresh-after-pane
+  - name: pmm-qa
+    branch: PMM-15929-rta-autorefresh-details-test
+    url: https://github.com/percona/pmm-qa
