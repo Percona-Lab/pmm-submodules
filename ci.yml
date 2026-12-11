@@ -1,4 +1,4 @@
 deps:
   - name: pmm
-    branch: agentic-home-demo
+    branch: agentic-home-native
     url: https://github.com/percona/pmm
