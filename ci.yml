@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-16038-agent-governance-ui
+    url: https://github.com/percona/pmm
