@@ -1,0 +1,3 @@
+deps:
+  - name: pmm
+    branch: PMM-16161-grafana-idle-session-timeout
