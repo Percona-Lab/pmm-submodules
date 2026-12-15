@@ -5,3 +5,6 @@ deps:
   - name: pmm-qa
     branch: PMM-15909-new-sidebar-navigation
     url: https://github.com/percona/pmm-qa
+  - name: grafana
+    branch: PMM-16064-sidebar-starred-section
+    url: https://github.com/percona/grafana
