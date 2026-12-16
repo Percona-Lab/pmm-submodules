@@ -1,0 +1,7 @@
+deps:
+  - name: pmm
+    branch: PMM-15548-node-exporter-1.13-collectors
+    url: https://github.com/percona/pmm
+  - name: node_exporter
+    branch: PMM-15548-upstream-sync
+    url: https://github.com/percona/node_exporter
