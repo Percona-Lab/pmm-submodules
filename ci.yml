@@ -1,0 +1,7 @@
+deps:
+  - name: pmm
+    branch: PMM-15743-pt-summary-plugins
+  - name: grafana
+    branch: PMM-15743-pt-summary-plugins
+  - name: pmm-qa
+    branch: PMM-15743-pt-summary-plugins
