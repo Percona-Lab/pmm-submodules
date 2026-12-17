@@ -2,3 +2,6 @@ deps:
   - name: pmm
     branch: PMM-15718-gr-flow-control-panels
     url: https://github.com/percona/pmm
+  - name: pmm-qa
+    branch: PMM-15718-gr-summary-empty-panels
+    url: https://github.com/percona/pmm-qa
