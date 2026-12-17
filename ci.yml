@@ -1,0 +1,7 @@
+deps:
+  - name: pmm
+    branch: PMM-13674-qa-fixes
+    url: https://github.com/percona/pmm
+  - name: pmm-qa
+    branch: PMM-13674-k8s-dashboards-tests
+    url: https://github.com/percona/pmm-qa
