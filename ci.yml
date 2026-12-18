@@ -1,0 +1,7 @@
+deps:
+  - name: pmm
+    branch: PMM-12868-enable-collectors
+    url: https://github.com/percona/pmm
+  - name: postgres_exporter
+    branch: PMM-16143-stat-wal-receiver
+    url: https://github.com/percona/postgres_exporter
