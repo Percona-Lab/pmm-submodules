@@ -1,0 +1,7 @@
+deps:
+  - name: pmm
+    branch: PMM-15726-service-threshold-overrides
+    url: https://github.com/percona/pmm
+  - name: pmm-qa
+    branch: PMM-15726-pg-dynamic-badge
+    url: https://github.com/percona/pmm-qa
