@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-16205-rta-telemetry
+    url: https://github.com/percona/pmm
