@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-16208-telemetry-node-type-external-services
+    url: https://github.com/percona/pmm
