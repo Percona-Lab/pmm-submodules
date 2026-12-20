@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-15833-vmagent-max-scrape-size
+    url: https://github.com/percona/pmm
