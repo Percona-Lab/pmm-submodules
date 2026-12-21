@@ -87,7 +87,7 @@ jobs:
 
   operations_e2e:
     name: Operations E2E
-    uses: percona/pmm-qa/.github/workflows/runner-e2e-tests-playwright.yml@PMM-16190-operations-on-via-settings-api
+    uses: percona/pmm-qa/.github/workflows/runner-e2e-tests-playwright.yml@main
     with:
       sha: ${{ inputs.sha || github.event.pull_request.head.sha || 'null' }}
       pmm_qa_branch: ${{ inputs.pmm_qa_branch || 'main' }}
