@@ -2,3 +2,6 @@ deps:
   - name: pmm
     branch: PMM-15129-fix-go-linter-issues
     url: https://github.com/percona/pmm
+  - name: pmm-qa
+    branch: PMM-15129-mongo-backup-error-quotes
+    url: https://github.com/percona/pmm-qa
