@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-15794-database-primary-only
+    url: https://github.com/percona/pmm
