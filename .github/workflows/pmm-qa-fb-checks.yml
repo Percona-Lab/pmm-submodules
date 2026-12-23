@@ -28,11 +28,6 @@ on:
         required: false
         type: string
         default: "latest-tarball"
-      launchable_confidence:
-        description: "Launchable subset confidence percentage"
-        default: '98%'
-        required: false
-        type: string
       sha:
         description: "SHA (leave empty if running manually, default - 'null')"
         required: false
@@ -73,28 +68,22 @@ jobs:
   integration_fb_suite:
     name: CLI
     uses: percona/pmm-qa/.github/workflows/fb-integration-suite.yml@main
-    secrets:
-      LAUNCHABLE_TOKEN: ${{ secrets.LAUNCHABLE_TOKEN }}
     with:
       sha: ${{ inputs.sha || github.event.pull_request.head.sha ||  'null' }}
       pmm_qa_branch: ${{ inputs.pmm_qa_branch || 'main' }}
       pmm_server_image: ${{ inputs.pmm_server_image || 'perconalab/pmm-server:3-dev-latest' }}
       pmm_client_image: ${{ inputs.pmm_client_image || 'perconalab/pmm-server:3-dev-latest' }}
       pmm_client_version: ${{ inputs.pmm_client_version || '3-dev-latest' }}
-      launchable_confidence: ${{ inputs.launchable_confidence || '98%' }}
 
   e2e_fb_suite:
     name: E2E
     uses: percona/pmm-qa/.github/workflows/fb-e2e-suite.yml@main
-    secrets:
-      LAUNCHABLE_TOKEN: ${{ secrets.LAUNCHABLE_TOKEN }}
     with:
       sha: ${{ inputs.sha || github.event.pull_request.head.sha ||  'null' }}
       pmm_qa_branch: ${{ inputs.pmm_qa_branch || 'main' }}
       pmm_server_image: ${{ inputs.pmm_server_image || 'perconalab/pmm-server:3-dev-latest' }}
       pmm_client_image: ${{ inputs.pmm_client_image || 'perconalab/pmm-server:3-dev-latest' }}
       pmm_client_version: ${{ inputs.pmm_client_version || '3-dev-latest' }}
-      launchable_confidence: ${{ inputs.launchable_confidence || '98%' }}
 
   notify_investigator:
     name: Fire Investigator routine
