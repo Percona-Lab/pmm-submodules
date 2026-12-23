@@ -19,9 +19,11 @@ To create a feature build (FB) you have to edit `ci.yml` and specify the branche
 deps:
   - name: pmm
     branch: PMM-0000-feature-branch
-  - name: pmm-qa
+  - name: grafana
     branch: PMM-0000-bugfix-branch
 ```
+
+FB Tests take the tests from `testing/` of the `pmm` branch above. If `pmm` is not listed, comes from a fork or has no `testing/` yet, they use `main`.
 
 To build from a fork, you need to additionally specify `url` for the dependency, for example:
 
