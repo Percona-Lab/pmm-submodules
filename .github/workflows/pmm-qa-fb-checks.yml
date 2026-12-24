@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       pmm_qa_branch:
-        description: "Branch for PMM-QA to checkout (pmm-qa)"
+        description: "percona/pmm branch to take the tests (testing/) from"
         required: false
         type: string
         default: "main"
@@ -57,7 +57,7 @@ on:
 jobs:
   helm_tests:
     name: Helm tests
-    uses: percona/pmm-qa/.github/workflows/helm-tests.yml@main
+    uses: percona/pmm/.github/workflows/qa-helm-tests.yml@main
     secrets: inherit
     with:
       sha: ${{ inputs.sha || github.event.pull_request.head.sha ||  'null' }}
@@ -67,7 +67,7 @@ jobs:
 
   integration_fb_suite:
     name: CLI
-    uses: percona/pmm-qa/.github/workflows/fb-integration-suite.yml@main
+    uses: percona/pmm/.github/workflows/qa-fb-integration-suite.yml@main
     with:
       sha: ${{ inputs.sha || github.event.pull_request.head.sha ||  'null' }}
       pmm_qa_branch: ${{ inputs.pmm_qa_branch || 'main' }}
@@ -77,7 +77,7 @@ jobs:
 
   e2e_fb_suite:
     name: E2E
-    uses: percona/pmm-qa/.github/workflows/fb-e2e-suite.yml@main
+    uses: percona/pmm/.github/workflows/qa-fb-e2e-suite.yml@main
     with:
       sha: ${{ inputs.sha || github.event.pull_request.head.sha ||  'null' }}
       pmm_qa_branch: ${{ inputs.pmm_qa_branch || 'main' }}
