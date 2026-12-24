@@ -5,5 +5,3 @@ deps:
     branch: PMM-15868-aurora-postgres-details
   - name: postgres_exporter
     branch: PMM-15868-aurora-postgres-details
-  - name: pmm-qa
-    branch: PMM-15868-aurora-tests
