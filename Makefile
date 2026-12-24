@@ -22,6 +22,7 @@ deps:                       ## Get deps from repos.
 	python3 ci.py
 
 trigger:                    ## Make an empty commit to trigger the build.
+	git pull
 	git commit -m 'chore: trigger FB' --allow-empty
 	git push
 
@@ -37,8 +38,8 @@ purge:                      ## Clean cache and leftovers. Please run this when s
 	git submodule foreach 'git reset --hard && git clean -xdff'
 
 fb:                         ## Create a feature build branch.
-  # Usage: make fb mainBranch=v3 featureBranch=PMM-XXXX-branch-name submodules="pmm pmm-managed"
-	$(eval MAIN_BRANCH = $(or $(mainBranch),v3))
+  # Usage: make fb mainBranch=main featureBranch=PMM-XXXX-branch-name submodules="pmm pmm-managed"
+	$(eval MAIN_BRANCH = $(or $(mainBranch),main))
 	git checkout $(MAIN_BRANCH)
 	make purge
 	git pull origin $(MAIN_BRANCH)
