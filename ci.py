@@ -67,6 +67,11 @@ class Builder():
     def merge_configs(self):
         if self.config_override is not None:
             for override_dep in self.config_override['deps']:
+                if override_dep['name'] == 'pmm-qa':
+                    logging.error(
+                        'The tests moved from percona/pmm-qa to testing/ in percona/pmm. Port the changes of your '
+                        'pmm-qa branch to testing/ on the pmm branch of this build, then remove pmm-qa from ci.yml')
+                    sys.exit(1)
 
                 for dep in self.config['deps']:
                     if dep['name'] == override_dep['name']:
@@ -160,7 +165,7 @@ class Builder():
         if GITHUB_TOKEN:
             github_api = github_client(GITHUB_TOKEN)
             repo = github_api.get_repo('Percona-Lab/pmm-submodules')
-            pr = repo.get_pulls(base='v3', head=f'Percona-Lab:{branch_name}')
+            pr = repo.get_pulls(base=repo.default_branch, head=f'Percona-Lab:{branch_name}')
             # TODO we can use totalCount here: https://github.com/PyGithub/PyGithub/blob/babcbcd04fd5605634855f621b8558afc5cbc515/github/PaginatedList.py#L102
             # but it works pretty strange. It returned count ALL PR from repo without filters
             hasPR = False
@@ -176,7 +181,7 @@ class Builder():
                     title=f'{branch_name} (FB)',
                     body=body,
                     head=branch_name,
-                    base='v3',
+                    base=repo.default_branch,
                     draft=True
                 )
                 logging.info(

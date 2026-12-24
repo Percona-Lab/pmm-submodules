@@ -19,9 +19,17 @@ To create a feature build (FB) you have to edit `ci.yml` and specify the branche
 deps:
   - name: pmm
     branch: PMM-0000-feature-branch
-  - name: pmm-qa
+  - name: grafana
     branch: PMM-0000-bugfix-branch
 ```
+
+FB Tests take the tests from `testing/` of the `pmm` branch above. If `pmm` is not listed, comes from a fork or has no `testing/` yet, they use `main`.
+
+If your build still lists `pmm-qa`, move it over:
+
+1. Merge `main` into your `pmm` branch, so it has `testing/`.
+2. Port the changes of your `pmm-qa` branch to `testing/` there. Without this step FB Tests run without them.
+3. Merge `main` into the feature build and remove the `pmm-qa` entry from `ci.yml`.
 
 To build from a fork, you need to additionally specify `url` for the dependency, for example:
 
@@ -100,7 +108,7 @@ git config --global push.default current
 
 ### What's a `global` repo in ci.yml?
 
-It's a branch name that this script will try to find in a repo instead of the default branch (usually called `main` or `v3`).
+It's a branch name that this script will try to find in a repo instead of the default branch (usually `main`).
 
 ### Can I build my FB as before using .gitmodules?
 
