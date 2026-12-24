@@ -1,0 +1,4 @@
+deps:
+  - name: mongodb_exporter
+    branch: PMM-16118-reauth-pooled-client
+    url: https://github.com/percona/mongodb_exporter
