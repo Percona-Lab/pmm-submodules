@@ -67,6 +67,11 @@ class Builder():
     def merge_configs(self):
         if self.config_override is not None:
             for override_dep in self.config_override['deps']:
+                if override_dep['name'] == 'pmm-qa':
+                    logging.error(
+                        'The tests moved from percona/pmm-qa to testing/ in percona/pmm. Port the changes of your '
+                        'pmm-qa branch to testing/ on the pmm branch of this build, then remove pmm-qa from ci.yml')
+                    sys.exit(1)
 
                 for dep in self.config['deps']:
                     if dep['name'] == override_dep['name']:
