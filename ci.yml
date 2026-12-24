@@ -5,6 +5,3 @@ deps:
   - name: grafana
     branch: PMM-15808-joinbyfield-empty-frames
     url: https://github.com/percona/grafana
-  - name: pmm-qa
-    branch: PMM-15808-backup-history-no-data
-    url: https://github.com/percona/pmm-qa
