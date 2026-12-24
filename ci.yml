@@ -5,6 +5,3 @@ deps:
 - name: grafana
   branch: PMM-15003-migrate-add-service-flow
   url: https://github.com/percona/grafana
-- name: pmm-qa
-  branch: PMM-15003-migrate-add-service-flow
-  url: https://github.com/percona/pmm-qa
