@@ -5,6 +5,3 @@ deps:
   - name: postgres_exporter
     branch: PMM-15887-pg-database-size
     url: https://github.com/percona/postgres_exporter
-  - name: pmm-qa
-    branch: PMM-15887-pg-database-size
-    url: https://github.com/percona/pmm-qa
