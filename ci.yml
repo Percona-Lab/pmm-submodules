@@ -1,4 +1,4 @@
 deps:
   - name: pmm
-    branch: PMM-16207-one-rta-agent # a631521d1
+    branch: PMM-16207-one-rta-agent # 1b84e3d98
     url: https://github.com/percona/pmm
