@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-15962-update-service-agent-status
+    url: https://github.com/percona/pmm
