@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-16066-rta-stopped-session-data
+    url: https://github.com/percona/pmm
