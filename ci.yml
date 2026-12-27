@@ -1,4 +1,4 @@
 deps:
   - name: pmm
-    branch: PMM-16025-rta-message-size # 62f7b09a6
+    branch: PMM-16025-rta-message-size # f59e74862
     url: https://github.com/percona/pmm
