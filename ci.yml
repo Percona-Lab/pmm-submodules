@@ -1,4 +1,4 @@
 deps:
   - name: pmm
-    branch: PMM-15571-otel-schema-settings # b26cc5b6b
+    branch: PMM-15571-otel-schema-settings # 47272772d
     url: https://github.com/percona/pmm
