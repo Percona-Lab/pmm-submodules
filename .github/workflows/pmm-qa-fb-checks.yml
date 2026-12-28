@@ -1,4 +1,6 @@
 name: "FB Tests"
+# The FB Tests gate in percona/pmm finds the run of a PR by this title.
+run-name: "FB Tests ${{ inputs.pmm_sha }}"
 
 on:
   workflow_dispatch:
@@ -30,6 +32,10 @@ on:
         default: "latest-tarball"
       sha:
         description: "SHA (leave empty if running manually, default - 'null')"
+        required: false
+        type: string
+      pmm_sha:
+        description: "percona/pmm commit in the images (leave empty if running manually)"
         required: false
         type: string
 
