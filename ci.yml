@@ -1,4 +1,4 @@
 deps:
   - name: pmm
-    branch: PMM-15571-otel-collector-service # b25d6b735
+    branch: PMM-15571-otel-collector-service # ee13467c9
     url: https://github.com/percona/pmm
