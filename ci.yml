@@ -1,4 +1,4 @@
 deps:
   - name: pmm
-    branch: PMM-15574-parser-presets # b954c0062
+    branch: PMM-15574-parser-presets # f12b9540e
     url: https://github.com/percona/pmm
