@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-15544-reopen-rta-channel # 64e635a52
+    url: https://github.com/percona/pmm
