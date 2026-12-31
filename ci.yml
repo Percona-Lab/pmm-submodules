@@ -1,0 +1,7 @@
+deps:
+- name: pmm
+  branch: PMM-15003-migrate-add-service-flow
+  url: https://github.com/percona/pmm
+- name: grafana
+  branch: PMM-15003-migrate-add-service-flow
+  url: https://github.com/percona/grafana
