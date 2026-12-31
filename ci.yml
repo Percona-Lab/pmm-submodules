@@ -1,0 +1,7 @@
+deps:
+  - name: pmm
+    branch: PMM-15429-proxysql-tls-files
+    url: https://github.com/percona/pmm
+  - name: proxysql_exporter
+    branch: PMM-15429-proxysql-tls-files
+    url: https://github.com/percona/proxysql_exporter
