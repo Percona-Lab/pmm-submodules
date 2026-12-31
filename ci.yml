@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-15129-replace-quoted-error-text-main
+    url: https://github.com/percona/pmm
