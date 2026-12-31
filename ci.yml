@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-7-cve-victoriametrics-20261222
+    url: https://github.com/percona/pmm
