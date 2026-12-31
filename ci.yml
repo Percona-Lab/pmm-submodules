@@ -1,0 +1,4 @@
+deps:
+- name: pmm
+  branch: PMM-15879-cluster-details-shell
+  url: https://github.com/percona/pmm
