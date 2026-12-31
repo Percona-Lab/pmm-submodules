@@ -1,0 +1,4 @@
+deps:
+- name: pmm
+  branch: PMM-16062-sharded-cluster-details
+  url: https://github.com/percona/pmm
