@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-15733-vmauth-buffer-large-queries # 94ca2707e
+    url: https://github.com/percona/pmm
