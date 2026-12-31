@@ -1,0 +1,5 @@
+deps:
+  - name: pmm
+    branch: PMM-16126-grafana-12.4.17
+  - name: grafana
+    branch: PMM-16126-grafana-12.4.17
