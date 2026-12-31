@@ -85,6 +85,21 @@ jobs:
       pmm_client_image: ${{ inputs.pmm_client_image || 'perconalab/pmm-server:3-dev-latest' }}
       pmm_client_version: ${{ inputs.pmm_client_version || '3-dev-latest' }}
 
+  operations_e2e:
+    name: Operations E2E
+    uses: percona/pmm/.github/workflows/qa-runner-e2e-tests-playwright.yml@main
+    with:
+      sha: ${{ inputs.sha || github.event.pull_request.head.sha || 'null' }}
+      pmm_qa_branch: ${{ inputs.pmm_qa_branch || 'main' }}
+      pmm_server_version: ${{ inputs.pmm_server_image || 'perconalab/pmm-server:3-dev-latest' }}
+      pmm_client_image: ${{ inputs.pmm_client_image || 'perconalab/pmm-client:3-dev-latest' }}
+      pmm_client_version: ${{ inputs.pmm_client_version || 'latest-tarball' }}
+      arch: amd64
+      setup_services: '--database psmdb,SETUP_TYPE=pss,OPERATIONS=true --database operations_nodes'
+      pmm_test_flag: '@operations'
+      enable_mongodb_operations: true
+      pmm_extensions_image: 'percona/pmm-extensions:3.12.0'
+
   notify_investigator:
     name: Fire Investigator routine
     needs:
