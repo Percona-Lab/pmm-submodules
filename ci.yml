@@ -1,0 +1,4 @@
+deps:
+  - name: pmm
+    branch: PMM-15629-server-url-not-found-hint
+    url: https://github.com/percona/pmm
